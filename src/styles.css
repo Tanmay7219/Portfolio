@@ -112,7 +112,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .section { padding: 93px 0; }
 .section-alt { background: color-mix(in srgb, var(--bg-soft) 58%, transparent); border-block: 1px solid var(--line); }
 .section-title { max-width: 760px; margin-bottom: 43px; }
-.section-title h2 { margin: 16px 0 14px; white-space: pre-line; font-size: clamp(2rem, 4.4vw, 3.2rem); line-height: 1.2; letter-spacing: -.035em; word-spacing: .045em; text-wrap: balance; }
+.section-title h2 { display: block; margin: 16px 0 14px; white-space: pre-line; font-size: clamp(2rem, 4.4vw, 3.2rem); line-height: 1.22; letter-spacing: 0 !important; word-spacing: .12em; text-wrap: pretty; }
 .section-title > p { max-width: 650px; margin: 0; color: var(--muted); font-size: .96rem; line-height: 1.75; }
 /* Consistent readable word spacing across section and card headings. */
 .hero h1, .project-card h3, .experience-top h3, .education-details h3, .cert-card h3, .contact-lead, .project-modal h2 { word-spacing: .035em; }
