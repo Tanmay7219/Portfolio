@@ -29,6 +29,11 @@ export default function ProjectModal({ project, onClose }) {
         <div className="tag-row modal-tags">{project.stack.map(item => <span className="tag" key={item}>{item}</span>)}</div>
         <p className="project-caveat">{project.note}</p>
         <div className="project-modal-actions">
+          {project.liveDemoUrl && (
+            <a className="btn btn-primary" href={project.liveDemoUrl} target="_blank" rel="noreferrer">
+              Open live website <ExternalLink size={16} />
+            </a>
+          )}
           {project.githubUrl && (
             <a className="btn btn-ghost" href={project.githubUrl} target="_blank" rel="noreferrer">
               View source on GitHub <ExternalLink size={16} />
