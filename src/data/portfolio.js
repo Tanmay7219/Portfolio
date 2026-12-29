@@ -122,7 +122,8 @@ export const projects = [
     ],
     stack: ['Python', 'Django 6', 'Django REST Framework', 'Simple JWT', 'HTML', 'Tailwind CSS', 'SQLite', 'PostgreSQL', 'MySQL'],
     githubUrl: 'https://github.com/Tanmay7219/student-work-bank',
-    note: 'Source code and setup documentation are available on GitHub. Render deployment is still in progress; a live demo link will be added after the hosted application is verified.'
+    liveDemoUrl: 'https://student-work-bank-ioyn.onrender.com',
+    note: 'The application is hosted on Render. The free web service may take a short time to wake up after inactivity.'
   }
 ];
 
