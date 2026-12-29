@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { ArrowUpRight, CheckCircle2, X } from 'lucide-react';
+import { ArrowUpRight, CheckCircle2, ExternalLink, X } from 'lucide-react';
 
 export default function ProjectModal({ project, onClose }) {
   useEffect(() => {
@@ -28,7 +28,14 @@ export default function ProjectModal({ project, onClose }) {
         </div>
         <div className="tag-row modal-tags">{project.stack.map(item => <span className="tag" key={item}>{item}</span>)}</div>
         <p className="project-caveat">{project.note}</p>
-        <button className="btn btn-primary" onClick={onClose}>Close details <ArrowUpRight size={16} /></button>
+        <div className="project-modal-actions">
+          {project.githubUrl && (
+            <a className="btn btn-ghost" href={project.githubUrl} target="_blank" rel="noreferrer">
+              View source on GitHub <ExternalLink size={16} />
+            </a>
+          )}
+          <button className="btn btn-primary" onClick={onClose}>Close details <ArrowUpRight size={16} /></button>
+        </div>
       </section>
     </div>
   );
