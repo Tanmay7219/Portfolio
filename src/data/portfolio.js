@@ -109,20 +109,21 @@ export const projects = [
   {
     id: 'work-bank',
     title: 'Work Bank for Students',
-    type: 'Full-stack academic application',
-    status: 'Academic project',
+    type: 'Full-stack web application · Academic project',
+    status: 'Built · deployment in progress',
     category: 'Full Stack',
-    summary: 'A platform concept connecting students with short-term work opportunities posted by businesses and individuals.',
-    problem: 'Students need a simple way to discover suitable short-term work and manage applications.',
-    approach: 'A Django-based web application with separate student, job-provider, and administrator workflows.',
+    summary: 'A student work marketplace that connects students with short-term opportunities posted by employers, with separate student and employer experiences for discovering work, managing listings, reviewing applications, and tracking completed gigs.',
+    problem: 'Students need a clear way to find suitable short-term work, while employers need a simple workflow to publish opportunities and manage applicants.',
+    approach: 'Built with Django and Django REST Framework, using server-rendered HTML/Tailwind templates, role-aware workflows, REST APIs, JWT authentication, and database configuration for local development and hosted deployment.',
     contributions: [
-      'Designed student, job-provider, and admin modules.',
-      'Planned job posting, search, application, and user-management workflows.',
-      'Used Django MVT, templates, and database-backed application structure.',
+      'Implemented core pages and workflows for authentication, job discovery and details, job posting, student and employer dashboards, profiles, and messaging.',
+      'Developed REST API functionality for authentication, job listing and filtering, bookmarks, applications, earnings, profiles, reviews, and messages.',
+      'Added student/employer role-based permissions, JWT refresh and logout support, and environment-based database configuration for SQLite, MySQL, and PostgreSQL deployments.'
     ],
-    stack: ['Python', 'Django', 'HTML', 'CSS', 'Bootstrap', 'SQLite'],
-    note: 'Academic project. Confirm implementation status of each module before presenting it as completed.',
-  },
+    stack: ['Python', 'Django 6', 'Django REST Framework', 'Simple JWT', 'HTML', 'Tailwind CSS', 'SQLite', 'PostgreSQL', 'MySQL'],
+    githubUrl: 'https://github.com/Tanmay7219/student-work-bank',
+    note: 'Source code and setup documentation are available on GitHub. Render deployment is still in progress; a live demo link will be added after the hosted application is verified.'
+  }
 ];
 
 export const experience = [
