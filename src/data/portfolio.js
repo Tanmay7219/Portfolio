@@ -9,7 +9,7 @@ export const profile = {
   github: 'https://github.com/Tanmay7219',
   // Add the exact public LinkedIn profile URL before publishing.
   linkedin: '',
-  resume: '/Tanmay_Sarode_Resume.pdf',
+  resume: `${import.meta.env.BASE_URL}Tanmay_Sarode_Resume.pdf`,
   intro: 'I build practical web applications with Java, Spring Boot, React, and databases. I enjoy turning real-world problems into clean, usable software and continuously improving my engineering fundamentals.',
   availability: 'Open to entry-level opportunities',
 };
