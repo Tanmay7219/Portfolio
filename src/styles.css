@@ -116,7 +116,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .section-title > p { max-width: 650px; margin: 0; color: var(--muted); font-size: .96rem; line-height: 1.75; }
 /* Consistent readable word spacing across section and card headings. */
 .hero h1, .project-card h3, .experience-top h3, .education-details h3, .cert-card h3, .contact-lead, .project-modal h2 { word-spacing: .035em; }
-.reveal { opacity: 0; transform: translateY(22px); transition: opacity .65s ease, transform .65s cubic-bezier(.2,.7,.2,1); transition-delay: var(--delay, 0ms); }
+.reveal { opacity: 1; transform: none; transition: opacity .65s ease, transform .65s cubic-bezier(.2,.7,.2,1); transition-delay: var(--delay, 0ms); }
 .reveal.revealed { opacity: 1; transform: translateY(0); }
 /* About */
 .about-grid { display: grid; grid-template-columns: 1fr .9fr; gap: 65px; align-items: start; }
