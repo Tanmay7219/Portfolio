@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { ArrowUpRight, Boxes, ExternalLink, FolderGit2 } from 'lucide-react';
+import { ArrowUpRight, Boxes, ExternalLink, FolderGit2, Github } from 'lucide-react';
 import SectionTitle from './SectionTitle.jsx';
 import ProjectModal from './ProjectModal.jsx';
 import { projects } from '../data/portfolio.js';
@@ -33,6 +33,20 @@ export default function Projects() {
               <h3>{project.title}</h3>
               <p>{project.summary}</p>
               <div className="tag-row">{project.stack.slice(0, 4).map(item => <span className="tag" key={item}>{item}</span>)}{project.stack.length > 4 && <span className="tag tag-more">+{project.stack.length - 4}</span>}</div>
+              {(project.githubUrl || project.liveDemoUrl) && (
+                <div className="project-card-actions" aria-label={`Links for ${project.title}`}>
+                  {project.githubUrl && (
+                    <a className="btn btn-ghost project-action-btn" href={project.githubUrl} target="_blank" rel="noreferrer">
+                      <Github size={15} /> GitHub
+                    </a>
+                  )}
+                  {project.liveDemoUrl && (
+                    <a className="btn btn-primary project-action-btn" href={project.liveDemoUrl} target="_blank" rel="noreferrer">
+                      Open website <ExternalLink size={15} />
+                    </a>
+                  )}
+                </div>
+              )}
               <button className="project-link" onClick={() => setSelected(project)}>Explore case study <ArrowUpRight size={16} /></button>
             </div>
           </article>)}
