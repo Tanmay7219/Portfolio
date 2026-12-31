@@ -104,7 +104,9 @@ export const projects = [
       'Used REST API and database-oriented application design.',
     ],
     stack: ['Java', 'Spring Boot', 'React.js', 'MySQL'],
-    note: 'Describe only the features you have implemented and can demonstrate in an interview.',
+    githubUrl: 'https://github.com/Tanmay7219/Skill-Gap-Analysis-Smart-Resume-Builder',
+    liveDemoUrl: 'https://tanmay7219.github.io/Skill-Gap-Analysis-Smart-Resume-Builder/',
+    note: 'The live link opens the GitHub Pages frontend. Backend and database integration should be described according to the features currently implemented and demonstrable.',
   },
   {
     id: 'work-bank',
